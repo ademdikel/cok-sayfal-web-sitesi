@@ -1,0 +1,776 @@
+/* Genel Ayarlar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1e3932;
+}
+
+/* 1. ÜST BAR (NAVBAR) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.logo img {
+    width: 90px;
+    height: 90px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1e3932;
+    font-weight: 600;
+    font-size: 14px;
+    margin: 0 15px;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #006241;
+    border-bottom: 2px solid #006241;
+}
+
+.login a {
+    text-decoration: none;
+    color: #1e3932;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* 2. SLIDER BÖLÜMÜ */
+.slider {
+    background-color: #006241; /* Klasik Starbucks Yeşili */
+    color: #ffffff;
+    position: relative;
+    padding: 60px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1000px;
+}
+
+.slider-image img {
+    width: 220px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.slider-text h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.slider-text p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #e0ece8;
+}
+
+.btn-kesfet {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #006241;
+    text-decoration: none;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn-kesfet:hover {
+    background-color: #e0ece8;
+}
+
+/* Slider Okları */
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.arrow.left {
+    left: 30px;
+}
+
+.arrow.right {
+    right: 30px;
+}
+
+/* Slider Alt Noktaları */
+.dots {
+    margin-top: 30px;
+    display: flex;
+    gap: 8px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+}
+
+.dot.active {
+    background-color: #ffffff;
+}
+
+/* 3. KARTLAR BÖLÜMÜ */
+.featured {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.featured h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #1e3932;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 15px;
+    width: 230px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Kare Görsel Alanı */
+.card-img {
+    width: 100%;
+    height: 180px;
+    background-color: #1e3932;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1e3932;
+}
+
+.btn-incele {
+    display: inline-block;
+    text-decoration: none;
+    color: #1e3932;
+    border: 1px solid #1e3932;
+    padding: 6px 28px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-incele:hover {
+    background-color: #006241;
+    color: #ffffff;
+    border-color: #006241;
+}
+
+/* 4. ALT BİLGİ (FOOTER) */
+.footer {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-top: 60px;
+}
+
+.social {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    background-color: #ffffff;
+    color: #111111;
+    border-radius: 50%;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.copyright a {
+    color: #ffffff;
+    text-decoration: none;
+    border-bottom: 1px solid #ffffff;
+}
+/* =========================================
+   MENÜ SAYFASI (menu.html) ÖZEL STİLLERİ
+   ========================================= */
+
+.menu-header {
+    background-color: #006241;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.menu-header h1 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.menu-header p {
+    font-size: 16px;
+    color: #e0ece8;
+}
+
+.menu-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.menu-category {
+    margin-bottom: 50px;
+}
+
+.category-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e3932;
+    border-bottom: 2px solid #006241;
+    padding-bottom: 8px;
+    margin-bottom: 25px;
+    display: inline-block;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.menu-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 98, 65, 0.15);
+}
+
+.menu-img {
+    width: 100%;
+    height: 200px;
+    background-color: #1e3932;
+    overflow: hidden;
+}
+
+.menu-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.menu-card:hover .menu-img img {
+    transform: scale(1.05);
+}
+
+.menu-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.menu-title-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.menu-title-price h3 {
+    font-size: 18px;
+    color: #1e3932;
+    font-weight: 700;
+}
+
+.menu-title-price .price {
+    background-color: #e8f3ef;
+    color: #006241;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.menu-info p {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.5;
+}
+/* =========================================
+   HAKKIMIZDA SAYFASI (hakkimizda.html) STİLLERİ
+   ========================================= */
+
+.about-header {
+    background-color: #006241;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.about-header h1 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.about-header p {
+    font-size: 16px;
+    color: #e0ece8;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Hikayemiz Bölümü */
+.about-story {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+}
+
+.story-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.story-image img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.story-text {
+    flex: 1.2;
+    min-width: 300px;
+}
+
+.story-text h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1e3932;
+    border-bottom: 2px solid #006241;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.story-text p {
+    font-size: 15px;
+    color: #444444;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Değerlerimiz Kartları */
+.section-subtitle {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e3932;
+    border-bottom: 2px solid #006241;
+    padding-bottom: 8px;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.value-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px 25px;
+    text-align: center;
+    border-top: 4px solid #006241;
+    transition: transform 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+}
+
+.value-icon {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.value-card h3 {
+    font-size: 18px;
+    color: #1e3932;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.6;
+}
+/* =========================================
+   İLETİŞİM SAYFASI (iletisim.html) STİLLERİ
+   ========================================= */
+
+.contact-header {
+    background-color: #006241;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.contact-header h1 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.contact-header p {
+    font-size: 16px;
+    color: #e0ece8;
+}
+
+.contact-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.contact-wrapper {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Sol Taraf: İletişim Bilgileri Kutusu */
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+    background-color: #f4f8f6;
+    padding: 35px;
+    border-radius: 12px;
+    border-left: 5px solid #006241;
+}
+
+.contact-info h2 {
+    font-size: 22px;
+    color: #1e3932;
+    margin-bottom: 12px;
+}
+
+.info-desc {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.info-icon {
+    font-size: 22px;
+    background-color: #ffffff;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.info-item h4 {
+    font-size: 15px;
+    color: #1e3932;
+    margin-bottom: 4px;
+}
+
+.info-item p {
+    font-size: 14px;
+    color: #555555;
+}
+
+/* Sağ Taraf: İletişim Formu Kutusu */
+.contact-form-box {
+    flex: 1.3;
+    min-width: 300px;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form-box h2 {
+    font-size: 22px;
+    color: #1e3932;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e3932;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333333;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #006241;
+}
+
+.btn-gonder {
+    background-color: #006241;
+    color: #ffffff;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-gonder:hover {
+    background-color: #1e3932;
+}
+/* =========================================
+   KONUMLAR SAYFASI (konumlar.html) STİLLERİ
+   ========================================= */
+
+.locations-header {
+    background-color: #006241;
+    color: #ffffff;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.locations-header h1 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.locations-header p {
+    font-size: 16px;
+    color: #e0ece8;
+}
+
+.locations-container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.locations-wrapper {
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+/* Sol Taraf: Şube Kartları */
+.store-list {
+    flex: 1;
+    min-width: 320px;
+}
+
+.store-list h2 {
+    font-size: 22px;
+    color: #1e3932;
+    border-bottom: 2px solid #006241;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.store-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    padding: 20px;
+    margin-bottom: 18px;
+    border-left: 4px solid #cccccc;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.store-card:hover,
+.store-card.active-store {
+    border-left-color: #006241;
+    transform: translateX(4px);
+}
+
+.store-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.store-top h3 {
+    font-size: 17px;
+    color: #1e3932;
+    font-weight: 700;
+}
+
+.status.open {
+    background-color: #e8f3ef;
+    color: #006241;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 15px;
+}
+
+.store-address,
+.store-hours {
+    font-size: 13.5px;
+    color: #555555;
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+.store-tags {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.store-tags span {
+    background-color: #f4f8f6;
+    color: #1e3932;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+/* Sağ Taraf: Harita Kutusu */
+.map-box {
+    flex: 1.2;
+    min-width: 320px;
+    min-height: 480px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+    border: 2px solid #e8f3ef;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 480px;
+    border: none;
+}

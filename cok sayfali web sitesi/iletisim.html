@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks - İletişim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ÜST BAR (NAVBAR) -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="https://media.designrush.com/inspiration_images/653819/conversions/1-desktop.jpg" alt="Starbucks Logo">
+            </a>
+        </div>
+        
+        <nav class="nav-links">
+            <a href="index1.html">ANA SAYFA</a>
+            <a href="menu.html">MENÜ</a>
+            <a href="hakkimizda.html">HAKKIMIZDA</a>
+            <a href="iletisim.html" class="active">İLETİŞİM</a>
+            <a href="konumlar.html">KONUMLAR</a>
+        </nav>
+
+        
+    </header>
+
+    <!-- İLETİŞİM ÜST BANNER -->
+    <section class="contact-header">
+        <h1>BİZE ULAŞIN</h1>
+        <p>Görüş, öneri ve sorularınız bizim için çok değerli.</p>
+    </section>
+
+    <!-- ANA İÇERİK -->
+    <main class="contact-container">
+        <div class="contact-wrapper">
+
+            <!-- SOL TARAF: İLETİŞİM BİLGİLERİ -->
+            <div class="contact-info">
+                <h2>İletişim Bilgileri</h2>
+                <p class="info-desc">Her türlü sorunuz için müşteri destek ekibimizle iletişime geçebilir veya yandaki formu doldurabilirsiniz.</p>
+
+                <div class="info-item">
+                    <span class="info-icon">📍</span>
+                    <div>
+                        <h4>Genel Merkez</h4>
+                        <p>Starbucks Türkiye Merkez Ofis, İstanbul / Türkiye</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon">📞</span>
+                    <div>
+                        <h4>Müşteri Hizmetleri</h4>
+                        <p>444 0 729 (SBX)</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon">✉️</span>
+                    <div>
+                        <h4>E-Posta</h4>
+                        <p>iletisim@starbucks.com.tr</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <span class="info-icon">🕒</span>
+                    <div>
+                        <h4>Çalışma Saatleri</h4>
+                        <p>Hafta içi: 09:00 - 18:00</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SAĞ TARAF: İLETİŞİM FORMU -->
+            <div class="contact-form-box">
+                <h2>Mesaj Gönderin</h2>
+                <form action="#" method="post" class="contact-form">
+                    <div class="form-group">
+                        <label for="fullname">Adınız Soyadınız</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Örn: Anıl Adem" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-Posta Adresiniz</label>
+                        <input type="email" id="email" name="email" placeholder="anıladem@gmail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Konu</label>
+                        <select id="subject" name="subject">
+                            <option value="oneri">Öneri / Teşekkür</option>
+                            <option value="sikayet">Şikayet Bildirimi</option>
+                            <option value="urun">Ürünler Hakkında Bilgi</option>
+                            <option value="diger">Diğer</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mesajınız</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Mesajınızı buraya yazabilirsiniz..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-gonder">Gönder</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ALT BİLGİ (FOOTER) -->
+    <footer class="footer">
+        <div class="social">
+            <span>Bizi Takip Edin</span>
+            <a href="#">f</a>
+            <a href="#">in</a>
+            <a href="#">▶</a>
+        </div>
+        <div class="copyright">
+            Tüm Hakları Saklıdır © 2026 &nbsp; <a href="iletisim.html">İletişim</a>
+        </div>
+    </footer>
+
+</body>
+</html>
